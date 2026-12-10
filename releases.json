@@ -1,0 +1,33 @@
+{
+  "studio": "DKN Studio",
+  "updatedAt": "2026-12-10T23:53:54.109Z",
+  "releases": [
+    {
+      "id": 477467896,
+      "tagName": "la-correita-v4",
+      "title": "La Correita v4",
+      "program": "La Correita",
+      "version": "la-correita-v4",
+      "platform": "windows",
+      "channel": "stable",
+      "notes": "Sistema de mesas\nMejora en modulo de fiado",
+      "draft": false,
+      "prerelease": false,
+      "publishedAt": "2026-12-10T23:40:34Z",
+      "htmlUrl": "https://github.com/dknestudio-droid/Updates-/releases/tag/la-correita-v4",
+      "uploadUrl": "https://uploads.github.com/repos/dknestudio-droid/Updates-/releases/477467896/assets{?name,label}",
+      "assets": [
+        {
+          "id": 862846499,
+          "name": "Instalador_La_Correita_OS_v4.exe",
+          "size": 6277293,
+          "download_count": 2,
+          "browser_download_url": "https://github.com/dknestudio-droid/Updates-/releases/download/la-correita-v4/Instalador_La_Correita_OS_v4.exe",
+          "content_type": "application/x-msdownload",
+          "updated_at": "2026-12-10T23:40:39Z"
+        }
+      ],
+      "totalDownloads": 2
+    }
+  ]
+}
