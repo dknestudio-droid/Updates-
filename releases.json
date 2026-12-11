@@ -1,6 +1,6 @@
 {
   "studio": "DKN Studio",
-  "updatedAt": "2026-12-10T23:53:54.109Z",
+  "updatedAt": "2026-12-11T13:56:56.800Z",
   "releases": [
     {
       "id": 477467896,
@@ -21,13 +21,13 @@
           "id": 862846499,
           "name": "Instalador_La_Correita_OS_v4.exe",
           "size": 6277293,
-          "download_count": 2,
+          "download_count": 4,
           "browser_download_url": "https://github.com/dknestudio-droid/Updates-/releases/download/la-correita-v4/Instalador_La_Correita_OS_v4.exe",
           "content_type": "application/x-msdownload",
           "updated_at": "2026-12-10T23:40:39Z"
         }
       ],
-      "totalDownloads": 2
+      "totalDownloads": 4
     }
   ]
 }
