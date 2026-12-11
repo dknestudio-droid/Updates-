@@ -1,7 +1,34 @@
 {
   "studio": "DKN Studio",
-  "updatedAt": "2026-12-11T13:56:56.800Z",
+  "updatedAt": "2026-12-11T13:59:57.552Z",
   "releases": [
+    {
+      "id": 478279635,
+      "tagName": "la-correita-v5",
+      "title": "La Correita v5",
+      "program": "La Correita",
+      "version": "la-correita-v5",
+      "platform": "windows",
+      "channel": "stable",
+      "notes": "Mejoras Sistema de Fiado\nOptimizacion de Procesos",
+      "draft": false,
+      "prerelease": false,
+      "publishedAt": "2026-12-11T13:59:51Z",
+      "htmlUrl": "https://github.com/dknestudio-droid/Updates-/releases/tag/la-correita-v5",
+      "uploadUrl": "https://uploads.github.com/repos/dknestudio-droid/Updates-/releases/478279635/assets{?name,label}",
+      "assets": [
+        {
+          "id": 865637587,
+          "name": "Instalador_La_Correita_OS_v4.exe",
+          "size": 6304443,
+          "download_count": 0,
+          "browser_download_url": "https://github.com/dknestudio-droid/Updates-/releases/download/la-correita-v5/Instalador_La_Correita_OS_v4.exe",
+          "content_type": "application/x-msdownload",
+          "updated_at": "2026-12-11T13:59:56Z"
+        }
+      ],
+      "totalDownloads": 0
+    },
     {
       "id": 477467896,
       "tagName": "la-correita-v4",
